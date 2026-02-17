@@ -1,0 +1,13 @@
+body {
+    font-family: 'Libre+Baskerville', serif;
+    text-align: center;
+    background-color: black;
+    color: aliceblue;
+}
+
+img{
+    height: 300px;
+    border: solid   white;
+    border-width: 6px;
+    margin-top: 150px;
+}
